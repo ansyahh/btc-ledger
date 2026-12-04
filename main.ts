@@ -13,7 +13,7 @@
 //
 // Exit (whichever comes first):
 //   - take-profit at +4% from the fill price;
-//   - stop-loss at -2% from the fill price;
+//   - stop-loss at -1.5% from the fill price;
 //   - trailing stop at -3% from the best close since the fill;
 //   - a 4% equity drawdown guard, which exits any open leg and resets
 //     whenever the book is flat again.
@@ -37,7 +37,7 @@ const SLOW_LEN = 48; // EMA length for the trend filter
 const DIP = 0.01; // buy a dip of at least 1% below the 96-bar high
 const SIZE_PCT = 100; // one leg uses all of total holdings
 const TAKE_PROFIT = 0.04;
-const STOP_LOSS = 0.02;
+const STOP_LOSS = 0.015;
 const TRAIL = 0.03;
 const GUARD = 0.04; // equity drawdown guard
 const COOLDOWN = 24; // steps to rest an asset after an exit

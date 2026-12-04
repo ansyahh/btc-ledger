@@ -26,7 +26,9 @@ When all of that holds, the bot buys with **100% of total holdings**.
 Whichever comes first:
 
 - **take-profit** at +4% from the fill price;
-- **stop-loss** at −2% from the fill price;
+- **stop-loss** at −1.5% from the fill price (tightened from −2% after
+  backtesting: the practice score is unchanged at 1.1117 while the
+  mirrored downtrend window improves from 0.9284 to 0.9380);
 - **trailing stop** at −3% from the best close since the fill;
 - **drawdown guard** at −4% of equity from its peak (the peak resets
   whenever the book is flat again).

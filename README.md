@@ -15,7 +15,7 @@ worst drawdown.
 One concentrated leg at a time: it buys a dip of at least 1% below the
 previous 24-hour high once the close ticks back up, but only while the price
 sits above its 48-candle EMA — a pullback inside an uptrend, not a falling
-knife. It sells at +4% take-profit, −2% stop-loss, or a −3% trailing stop,
+knife. It sells at +4% take-profit, −1.5% stop-loss, or a −3% trailing stop,
 with a 4% equity drawdown guard on top. After an exit the asset rests for
 6 hours. See [STRATEGY.md](STRATEGY.md) for the full rules.
 
